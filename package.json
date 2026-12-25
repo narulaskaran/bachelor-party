@@ -21,7 +21,7 @@
   },
   "dependencies": {
     "@ai-sdk/openai": "^4.0.143",
-    "@modelcontextprotocol/sdk": "^1.32.2",
+    "@modelcontextprotocol/sdk": "^1.32.3",
     "@neondatabase/serverless": "^1.1.0",
     "@vercel/analytics": "^2.0.1",
     "ai": "^7.1.17",
