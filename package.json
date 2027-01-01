@@ -20,7 +20,7 @@
     "test": "vitest run"
   },
   "dependencies": {
-    "@ai-sdk/openai": "^4.0.143",
+    "@ai-sdk/openai": "^4.0.145",
     "@modelcontextprotocol/sdk": "^1.32.3",
     "@neondatabase/serverless": "^1.1.0",
     "@vercel/analytics": "^2.0.1",
